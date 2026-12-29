@@ -60,6 +60,27 @@ footer .button{display:inline-flex;align-items:center;gap:10px}
 <div class="row"><b>04</b><div><h3>Website Design</h3><p>A simple site that makes it easy to reach you.</p></div></div>
 <div class="row"><b>05</b><div><h3>Social Media Consultation</h3><p>Practical advice on what to fix and try next.</p></div></div>
 </section>
+<section id="pricing">
+<style>
+#pricing .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+#pricing .card{background:#fff;color:#14264a;border-radius:16px;padding:24px}
+#pricing .price{font-size:1.6rem;font-weight:700;margin:0}
+</style>
+<h2>Services &amp; pricing</h2>
+<p>Launch rates for Ontario businesses, in Canadian dollars.</p>
+<div class="cards">
+<div class="card"><h3>Social Starter</h3><p class="price">$400/month</p><p>1 platform, 8 posts, captions, scheduling, 1 round of edits.</p></div>
+<div class="card"><h3>Social Growth</h3><p class="price">$750/month</p><p>2 platforms, 12 posts including 4 reels, captions, scheduling, monthly report, 1 round of edits.</p></div>
+<div class="card"><h3>Social Premium</h3><p class="price">$1,300/month</p><p>3 platforms, 20 posts including 8 reels, captions, scheduling, weekday replies, monthly report, 2 rounds of edits.</p></div>
+<div class="card"><h3>Content Session</h3><p class="price">$275</p><p>2-hour shoot, 20 edited photos, 3 reels. Travel may be extra.</p></div>
+<div class="card"><h3>Branding</h3><p class="price">$450</p><p>Logo, colours, fonts, style guide, 2 rounds of edits.</p></div>
+<div class="card"><h3>Website Design</h3><p class="price">$850</p><p>One-page site with contact form, 2 rounds of edits. Domain fees extra.</p></div>
+<div class="card"><h3>Consultation</h3><p class="price">$60</p><p>60-minute review and written action plan.</p></div>
+</div>
+<p><b>Extras:</b> post $30, reel $75, edit round $40. Ad spend is paid directly to the platform.</p>
+<p><b>Terms:</b> Reels in monthly packages use your clips. Monthly plans are paid upfront each month and can be cancelled with 30 days' written notice. Projects are 50% to book, 50% on delivery. Follower and sales results aren't guaranteed.</p>
+<a class="button" href="#contact">Get a free quote →</a>
+</section>
 
 <section class="dark" id="process">
 <h2>How we work</h2>
@@ -78,6 +99,17 @@ footer .button{display:inline-flex;align-items:center;gap:10px}
 <label>Email<input type="email" name="email" required></label>
 <label>Business name<input type="text" name="business"></label>
 <label>Instagram or website<input type="text" name="link"></label>
+  <label>Service<br><select name="service" style="width:100%;padding:12px;font:inherit">
+<option>Not sure yet</option>
+<option>Social Starter</option>
+<option>Social Growth</option>
+<option>Social Premium</option>
+<option>Content Session</option>
+<option>Branding</option>
+<option>Website Design</option>
+<option>Consultation</option>
+</select></label>
+
 <label>How can we help?<textarea name="message" rows="5" required></textarea></label>
 <button type="submit">Send message</button>
 </form>
