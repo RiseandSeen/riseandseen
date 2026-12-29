@@ -22,6 +22,10 @@ section{padding:80px 6%}
 .row h3{margin:0}
 .row p{margin:4px 0 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px}
+form{max-width:640px}
+label{display:block;margin-top:16px}
+input,textarea{box-sizing:border-box;width:100%;padding:12px;margin-top:6px;border:1px solid var(--navy);border-radius:8px;background:#fff;color:var(--navy);font:inherit}
+button{margin-top:24px;padding:14px 32px;border:0;border-radius:40px;background:var(--navy);color:var(--cream);font:inherit;cursor:pointer}
 footer{padding:48px 6%;border-top:1px solid;text-align:center}
 footer .button{display:inline-flex;align-items:center;gap:10px}
 </style>
@@ -65,7 +69,14 @@ footer .button{display:inline-flex;align-items:center;gap:10px}
 
 <section id="contact">
 <h2>Ready to rise?<br>Let's build it together.</h2>
-<a class="button" href="mailto:riseandseen@yahoo.com?subject=Work%20with%20Rise%20%26%20Seen">Work with us →</a>
+<form action="https://formspree.io/f/xrpkjjbl" method="POST">
+<label>Your name<input type="text" name="name" required></label>
+<label>Email<input type="email" name="email" required></label>
+<label>Business name<input type="text" name="business"></label>
+<label>Instagram or website<input type="text" name="link"></label>
+<label>How can we help?<textarea name="message" rows="5" required></textarea></label>
+<button type="submit">Send message</button>
+</form>
 </section>
 
 <footer>
@@ -74,7 +85,7 @@ footer .button{display:inline-flex;align-items:center;gap:10px}
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1"/></svg>
 @riseandseen.to
 </a>
-<p>© 2026 Rise &amp; Seen · Toronto · <a href="mailto:riseandseen@yahoo.com">riseandseen@yahoo.com</a></p>
+<p>© 2026 Rise &amp; Seen · Toronto · <a href="mailto:hello@example.com">hello@example.com</a></p>
 </footer>
 </body>
 </html>
